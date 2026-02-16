@@ -92,5 +92,4 @@ miranda-gourmet-food/
 <br/>├─ .env.example
 <br/>├─ package.json
 <br/>├─ tsconfig.json
-<br/>├─ vite.config.ts
-<br/>└─ README.md
+<br/>└─ vite.config.ts
