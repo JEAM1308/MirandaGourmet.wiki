@@ -50,18 +50,18 @@ Flujo:
 ## Arquitectura base (diagrama mental)
 
 App monta:
-- Router
-- Layout
-- CartProvider
+> - Router
+> - Layout
+> - CartProvider
 Routes por dominio:
-- /home + catálogo
-- /product/:slug
-- /cart
-- /checkout/success
-- /checkout/cancel
+> - /home + catálogo
+> - /product/:slug
+> - /cart
+> - /checkout/success
+> - /checkout/cancel
 Serverless:
-- POST /api/checkout/create-session
-- (opcional fase 2) POST /api/webhooks/stripe
+> - POST /api/checkout/create-session
+> - (opcional fase 2) POST /api/webhooks/stripe
 
 ***
 ## Convenciones
